@@ -822,6 +822,8 @@ import date_utils
 from call_logger import CallLog
 from journey_state import CallState, GuardError
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("ai-medical-agent")
 
 settings = Settings.load()
